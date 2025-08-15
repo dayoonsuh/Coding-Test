@@ -22,9 +22,11 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/dayoonsuh/Coding-Test/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/dayoonsuh/Coding-Test/tree/master/0009-palindrome-number) |
+| [0012-integer-to-roman](https://github.com/dayoonsuh/Coding-Test/tree/master/0012-integer-to-roman) |
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/dayoonsuh/Coding-Test/tree/master/0012-integer-to-roman) |
 | [0014-longest-common-prefix](https://github.com/dayoonsuh/Coding-Test/tree/master/0014-longest-common-prefix) |
 ## Trie
 |  |
@@ -38,6 +40,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/dayoonsuh/Coding-Test/tree/master/0012-integer-to-roman) |
 | [2204-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/dayoonsuh/Coding-Test/tree/master/2204-find-subsequence-of-length-k-with-the-largest-sum) |
 ## Heap (Priority Queue)
 |  |
