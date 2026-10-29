@@ -7,6 +7,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/dayoonsuh/Coding-Test/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/dayoonsuh/Coding-Test/tree/master/0016-3sum-closest) |
+| [0066-plus-one](https://github.com/dayoonsuh/Coding-Test/tree/master/0066-plus-one) |
 | [2204-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/dayoonsuh/Coding-Test/tree/master/2204-find-subsequence-of-length-k-with-the-largest-sum) |
 ## Two Pointers
 |  |
@@ -23,6 +24,7 @@
 | [0002-add-two-numbers](https://github.com/dayoonsuh/Coding-Test/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/dayoonsuh/Coding-Test/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/dayoonsuh/Coding-Test/tree/master/0012-integer-to-roman) |
+| [0066-plus-one](https://github.com/dayoonsuh/Coding-Test/tree/master/0066-plus-one) |
 ## String
 |  |
 | ------- |
