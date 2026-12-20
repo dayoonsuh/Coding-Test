@@ -14,6 +14,7 @@
 | [0066-plus-one](https://github.com/dayoonsuh/Coding-Test/tree/master/0066-plus-one) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/dayoonsuh/Coding-Test/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/dayoonsuh/Coding-Test/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/dayoonsuh/Coding-Test/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2204-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/dayoonsuh/Coding-Test/tree/master/2204-find-subsequence-of-length-k-with-the-largest-sum) |
 ## Two Pointers
 |  |
@@ -53,6 +54,7 @@
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/dayoonsuh/Coding-Test/tree/master/0016-3sum-closest) |
+| [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/dayoonsuh/Coding-Test/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2204-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/dayoonsuh/Coding-Test/tree/master/2204-find-subsequence-of-length-k-with-the-largest-sum) |
 ## Hash Table
 |  |
@@ -121,4 +123,8 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/dayoonsuh/Coding-Test/tree/master/0278-first-bad-version) |
+## Counting
+|  |
+| ------- |
+| [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/dayoonsuh/Coding-Test/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 <!---LeetCode Topics End-->
