@@ -5,6 +5,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/dayoonsuh/Coding-Test/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/dayoonsuh/Coding-Test/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/dayoonsuh/Coding-Test/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/dayoonsuh/Coding-Test/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -52,6 +53,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/dayoonsuh/Coding-Test/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/dayoonsuh/Coding-Test/tree/master/0012-integer-to-roman) |
 | [2204-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/dayoonsuh/Coding-Test/tree/master/2204-find-subsequence-of-length-k-with-the-largest-sum) |
 ## Heap (Priority Queue)
