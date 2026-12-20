@@ -15,6 +15,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/dayoonsuh/Coding-Test/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/dayoonsuh/Coding-Test/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/dayoonsuh/Coding-Test/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/dayoonsuh/Coding-Test/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2204-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/dayoonsuh/Coding-Test/tree/master/2204-find-subsequence-of-length-k-with-the-largest-sum) |
 ## Two Pointers
 |  |
@@ -26,6 +27,7 @@
 | [0027-remove-element](https://github.com/dayoonsuh/Coding-Test/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/dayoonsuh/Coding-Test/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/dayoonsuh/Coding-Test/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/dayoonsuh/Coding-Test/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Greedy
 |  |
 | ------- |
@@ -127,4 +129,8 @@
 |  |
 | ------- |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/dayoonsuh/Coding-Test/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
+## Simulation
+|  |
+| ------- |
+| [2149-rearrange-array-elements-by-sign](https://github.com/dayoonsuh/Coding-Test/tree/master/2149-rearrange-array-elements-by-sign) |
 <!---LeetCode Topics End-->
