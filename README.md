@@ -11,6 +11,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/dayoonsuh/Coding-Test/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/dayoonsuh/Coding-Test/tree/master/0027-remove-element) |
 | [0066-plus-one](https://github.com/dayoonsuh/Coding-Test/tree/master/0066-plus-one) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/dayoonsuh/Coding-Test/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [2204-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/dayoonsuh/Coding-Test/tree/master/2204-find-subsequence-of-length-k-with-the-largest-sum) |
 ## Two Pointers
 |  |
@@ -21,6 +22,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/dayoonsuh/Coding-Test/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/dayoonsuh/Coding-Test/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/dayoonsuh/Coding-Test/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/dayoonsuh/Coding-Test/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Greedy
 |  |
 | ------- |
@@ -106,4 +108,8 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/dayoonsuh/Coding-Test/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Binary Search
+|  |
+| ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/dayoonsuh/Coding-Test/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 <!---LeetCode Topics End-->
