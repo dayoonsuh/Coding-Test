@@ -16,6 +16,7 @@
 | [0744-find-smallest-letter-greater-than-target](https://github.com/dayoonsuh/Coding-Test/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/dayoonsuh/Coding-Test/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/dayoonsuh/Coding-Test/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2150-find-all-lonely-numbers-in-the-array](https://github.com/dayoonsuh/Coding-Test/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2204-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/dayoonsuh/Coding-Test/tree/master/2204-find-subsequence-of-length-k-with-the-largest-sum) |
 ## Two Pointers
 |  |
@@ -63,6 +64,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/dayoonsuh/Coding-Test/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/dayoonsuh/Coding-Test/tree/master/0012-integer-to-roman) |
+| [2150-find-all-lonely-numbers-in-the-array](https://github.com/dayoonsuh/Coding-Test/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2204-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/dayoonsuh/Coding-Test/tree/master/2204-find-subsequence-of-length-k-with-the-largest-sum) |
 ## Heap (Priority Queue)
 |  |
@@ -129,6 +131,7 @@
 |  |
 | ------- |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/dayoonsuh/Coding-Test/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
+| [2150-find-all-lonely-numbers-in-the-array](https://github.com/dayoonsuh/Coding-Test/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 ## Simulation
 |  |
 | ------- |
