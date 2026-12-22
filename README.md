@@ -19,6 +19,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/dayoonsuh/Coding-Test/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/dayoonsuh/Coding-Test/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2204-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/dayoonsuh/Coding-Test/tree/master/2204-find-subsequence-of-length-k-with-the-largest-sum) |
+| [2653-sliding-subarray-beauty](https://github.com/dayoonsuh/Coding-Test/tree/master/2653-sliding-subarray-beauty) |
 | [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/dayoonsuh/Coding-Test/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
 ## Two Pointers
 |  |
@@ -71,6 +72,7 @@
 | [0012-integer-to-roman](https://github.com/dayoonsuh/Coding-Test/tree/master/0012-integer-to-roman) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/dayoonsuh/Coding-Test/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2204-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/dayoonsuh/Coding-Test/tree/master/2204-find-subsequence-of-length-k-with-the-largest-sum) |
+| [2653-sliding-subarray-beauty](https://github.com/dayoonsuh/Coding-Test/tree/master/2653-sliding-subarray-beauty) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -147,6 +149,7 @@
 |  |
 | ------- |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/dayoonsuh/Coding-Test/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [2653-sliding-subarray-beauty](https://github.com/dayoonsuh/Coding-Test/tree/master/2653-sliding-subarray-beauty) |
 | [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/dayoonsuh/Coding-Test/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
 ## Prefix Sum
 |  |
