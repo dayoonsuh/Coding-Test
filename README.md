@@ -16,6 +16,7 @@
 | [0066-plus-one](https://github.com/dayoonsuh/Coding-Test/tree/master/0066-plus-one) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/dayoonsuh/Coding-Test/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/dayoonsuh/Coding-Test/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0986-interval-list-intersections](https://github.com/dayoonsuh/Coding-Test/tree/master/0986-interval-list-intersections) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/dayoonsuh/Coding-Test/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/dayoonsuh/Coding-Test/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/dayoonsuh/Coding-Test/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -33,6 +34,7 @@
 | [0027-remove-element](https://github.com/dayoonsuh/Coding-Test/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/dayoonsuh/Coding-Test/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/dayoonsuh/Coding-Test/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0986-interval-list-intersections](https://github.com/dayoonsuh/Coding-Test/tree/master/0986-interval-list-intersections) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/dayoonsuh/Coding-Test/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Greedy
 |  |
@@ -162,4 +164,8 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/dayoonsuh/Coding-Test/tree/master/0056-merge-intervals) |
+## Sweep Line
+|  |
+| ------- |
+| [0986-interval-list-intersections](https://github.com/dayoonsuh/Coding-Test/tree/master/0986-interval-list-intersections) |
 <!---LeetCode Topics End-->
